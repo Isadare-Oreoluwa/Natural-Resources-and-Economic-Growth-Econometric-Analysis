@@ -187,7 +187,7 @@ The comprehensive research report covers:
 - Country Fixed-Effects Analysis
 - Discussion and Conclusion
 
-📄 **View Report:** [Resource Curse Report]
+📄 **View Report:** [Resource Curse Report](https://github.com/Isadare-Oreoluwa/Natural-Resources-and-Economic-Growth-Econometric-Analysis/blob/main/Resource%20Curse%20Project.docx)
 
 ---
 
